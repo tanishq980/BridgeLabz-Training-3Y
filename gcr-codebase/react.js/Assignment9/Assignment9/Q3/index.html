@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q3 - Interactive FAQ</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:700px;margin:20px auto}
+.faq-item{background:#fff;margin-bottom:10px;border-radius:8px;border:1px solid #ddd;padding:10px}
+.question{cursor:pointer;font-weight:bold;margin:0;padding:6px}
+.answer{display:none;padding:6px}
+.question.hovered{color:#d35400}
+.faq-item.focused{background:#d6eaff}
+</style></head>
+<body>
+<main><h1>FAQ</h1><p><small>Click = toggle, double-click a question = collapse all</small></p>
+<section>
+<div class="faq-item"><h3 class="question">What is jQuery?</h3><div class="answer">A fast JavaScript library. <br><input type="text" placeholder="Your comment"></div></div>
+<div class="faq-item"><h3 class="question">Why use jQuery?</h3><div class="answer">Shorter code and cross-browser support. <br><input type="text" placeholder="Your comment"></div></div>
+<div class="faq-item"><h3 class="question">How to include jQuery?</h3><div class="answer">Using a CDN script tag or a local file. <br><input type="text" placeholder="Your comment"></div></div>
+<div class="faq-item"><h3 class="question">What is the dollar sign?</h3><div class="answer">Alias for the jQuery function. <br><input type="text" placeholder="Your comment"></div></div>
+<div class="faq-item"><h3 class="question">Is jQuery still used?</h3><div class="answer">Yes, in many legacy and WordPress sites. <br><input type="text" placeholder="Your comment"></div></div>
+</section></main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>

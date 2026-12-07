@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q4 - Special Offer Banner</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:700px;margin:20px auto}
+.banner{padding:25px;margin:8px 0;color:#fff;border-radius:8px;font-size:20px;text-align:center}
+#b1{background:#e74c3c}#b2{background:#27ae60}#b3{background:#2980b9}#b4{background:#8e44ad}#b5{background:#f39c12}
+button{padding:7px 12px;margin:3px;cursor:pointer}
+#rotator{position:relative;height:90px}
+#rotator .rot{position:absolute;width:100%;display:none;margin:0;box-sizing:border-box}
+</style></head>
+<body><main>
+<h1>Special Offers</h1>
+<section id="controls">
+<button id="hideBtn">Hide</button><button id="showBtn">Show</button>
+<button id="slideUp">Slide Up</button><button id="slideDown">Slide Down</button>
+<button id="fadeOut">Fade Out</button><button id="fadeIn">Fade In</button>
+</section>
+<section id="banners">
+<div class="banner" id="b1">50% OFF Electronics</div>
+<div class="banner" id="b2">Buy 1 Get 1 Free - Fashion</div>
+<div class="banner" id="b3">Free Delivery above Rs. 499</div>
+<div class="banner" id="b4">Flat Rs. 200 Cashback</div>
+<div class="banner" id="b5">Mega Sale Ends Sunday</div>
+</section>
+<h2>Auto-rotating banner (every 5 seconds)</h2>
+<section id="rotator">
+<div class="banner rot" style="background:#e74c3c">Offer 1: Diwali Sale</div>
+<div class="banner rot" style="background:#27ae60">Offer 2: New Year Deals</div>
+<div class="banner rot" style="background:#2980b9">Offer 3: Student Discount</div>
+<div class="banner rot" style="background:#8e44ad">Offer 4: Combo Offers</div>
+<div class="banner rot" style="background:#f39c12">Offer 5: Clearance Sale</div>
+</section></main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q9 - Multi jQuery Widgets</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:750px;margin:20px auto}
+.widget{background:#fff;border:2px solid #ddd;border-radius:8px;padding:14px;margin:12px 0;position:relative}
+.widget.active{border-color:#2c3e90;box-shadow:0 0 8px #2c3e9066}
+#carousel{height:70px;overflow:hidden}
+.slide{display:none;height:70px;line-height:70px;text-align:center;font-size:22px;color:#fff;border-radius:6px}
+.tip{position:absolute;background:#333;color:#fff;padding:4px 8px;border-radius:4px;font-size:12px;display:none;z-index:5}
+#modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:#0008}
+#modal .box{background:#fff;width:300px;margin:120px auto;padding:20px;border-radius:8px;text-align:center}
+button{padding:7px 12px;cursor:pointer}
+</style></head>
+<body><main>
+<h1>Dashboard</h1>
+<p id="versions"></p>
+<section class="widget" id="w1"><h3>Carousel (jQuery v1)</h3>
+<div id="carousel">
+<div class="slide" style="background:#e74c3c">Slide 1</div>
+<div class="slide" style="background:#27ae60">Slide 2</div>
+<div class="slide" style="background:#2980b9">Slide 3</div>
+<div class="slide" style="background:#8e44ad">Slide 4</div>
+<div class="slide" style="background:#f39c12">Slide 5</div></div></section>
+<section class="widget" id="w2"><h3>Notifications (jQuery v2)</h3>
+<button id="openModal">Show Notification</button></section>
+<section class="widget" id="w3" data-tip="Tooltip on Widget 3"><h3>Stats Widget</h3><p>Hover me for tooltip.</p></section>
+<section class="widget" id="w4" data-tip="Tooltip on Widget 4"><h3>Messages Widget</h3><p>Hover me for tooltip.</p></section>
+</main>
+<div id="modal"><div class="box"><p>You have a new notification!</p><button id="closeModal">Close</button></div></div>
+
+<!-- Load jQuery 1.x, then give its control to variable $v1 -->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script>var $v1 = jQuery.noConflict(true);</script>
+<!-- Load jQuery 3.x, then give its control to variable $v2 -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>var $v2 = jQuery.noConflict(true);</script>
+<script src="script.js"></script>
+</body></html>

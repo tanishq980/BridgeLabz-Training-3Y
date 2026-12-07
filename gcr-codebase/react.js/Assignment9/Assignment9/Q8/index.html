@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q8 - Dynamic Blog Posts</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:700px;margin:20px auto}
+.post{background:#fff;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ddd}
+.tag{display:inline-block;background:#2c3e90;color:#fff;border-radius:4px;padding:1px 6px;font-size:12px;margin:2px}
+.featured{border:2px solid gold}
+button{padding:7px 12px;margin:3px;cursor:pointer}
+</style></head>
+<body><main>
+<h1>Blog Admin</h1>
+<section id="controls">
+<button id="addPost">Add New Post</button>
+<button id="addFeatured">Prepend Featured Post</button>
+<button id="removeLast">Remove Last Post</button><br>
+<input type="text" id="tagText" placeholder="Tag name"><button id="tagBefore">Tag Before Title (last post)</button><button id="tagAfter">Tag After Content (last post)</button><br>
+<input type="text" id="keyword" placeholder="Keyword"><button id="highlightBtn">Highlight Posts</button>
+</section>
+<section id="posts">
+<article class="post"><h3>Intro to jQuery</h3><p>jQuery makes DOM manipulation easy.</p></article>
+<article class="post"><h3>Learning Java</h3><p>Java is object oriented and platform independent.</p></article>
+<article class="post"><h3>DBMS Basics</h3><p>Normalization reduces redundancy in a database.</p></article>
+<article class="post"><h3>DSA Tips</h3><p>Practice arrays, trees and graphs daily.</p></article>
+<article class="post"><h3>Web Design</h3><p>Responsive design works on all screens.</p></article>
+</section></main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>

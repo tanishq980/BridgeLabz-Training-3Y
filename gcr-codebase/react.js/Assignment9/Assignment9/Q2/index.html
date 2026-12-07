@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q2 - Product Highlight</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{display:flex;flex-wrap:wrap;gap:14px;max-width:900px;margin:20px auto}
+.product{width:260px;padding:14px;background:#fff;border:1px solid #ccc;border-radius:8px;cursor:pointer;position:relative}
+.product[data-discount]{border:2px dashed #e67e22}
+.product[data-discount]::after{content:"SALE " attr(data-discount);position:absolute;top:8px;right:8px;background:#e67e22;color:#fff;font-size:12px;padding:2px 6px;border-radius:4px}
+.product.highlight{background:#fff3b0 !important}
+.fav{font-size:24px;color:#999}
+.fav.selected{color:red}
+.details{display:none;margin-top:8px;font-size:13px;color:#555}
+</style></head>
+<body>
+<header><h1 style="text-align:center">Our Products</h1></header>
+<main>
+  <article class="product" data-stock="true" data-discount="20%"><h3>Laptop</h3><p>Rs. 50000</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Laptop - 1 year warranty, free delivery.</div></article>
+  <article class="product" data-stock="true"><h3>Headphones</h3><p>Rs. 2000</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Headphones - 1 year warranty, free delivery.</div></article>
+  <article class="product" data-stock="false" data-discount="20%"><h3>Smart Watch</h3><p>Rs. 3500</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Smart Watch - 1 year warranty, free delivery.</div></article>
+  <article class="product" data-stock="true" data-discount="20%"><h3>Keyboard</h3><p>Rs. 1500</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Keyboard - 1 year warranty, free delivery.</div></article>
+  <article class="product" data-stock="true" data-discount="20%"><h3>Mouse</h3><p>Rs. 700</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Mouse - 1 year warranty, free delivery.</div></article>
+  <article class="product" data-stock="false"><h3>Webcam</h3><p>Rs. 2500</p><span class="fav" title="Favorite">&#9825;</span><div class="details">Details: Webcam - 1 year warranty, free delivery.</div></article>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>

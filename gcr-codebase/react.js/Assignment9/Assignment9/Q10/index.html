@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q10 - Registration Form Validation</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:400px;margin:30px auto;background:#fff;padding:20px;border-radius:10px}
+input{width:100%;padding:8px;margin:4px 0 10px;box-sizing:border-box;border:1px solid #ccc;border-radius:4px}
+button{padding:8px 16px;cursor:pointer}
+.error{color:red;font-size:12px;display:block;min-height:14px}
+#success{background:#d4edda;color:#155724;padding:8px;border-radius:5px;display:none;margin-top:10px}
+</style></head>
+<body><main>
+<h1>Register</h1>
+<form id="regForm" novalidate>
+<label for="name">Name</label><input type="text" id="name"><span class="error" id="nameErr"></span>
+<label for="email">Email</label><input type="email" id="email"><span class="error" id="emailErr"></span>
+<label for="password">Password</label><input type="password" id="password"><span class="error" id="passErr"></span>
+<button type="submit">Register</button>
+</form>
+<div id="success"></div>
+<small>Already taken emails: test@gmail.com, admin@site.com</small>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>
