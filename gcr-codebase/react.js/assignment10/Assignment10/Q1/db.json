@@ -1,0 +1,10 @@
+{
+  "products": [
+    {"id": 1, "name": "Wireless Mouse", "price": 799, "image": "https://placehold.co/60x60?text=Mouse"},
+    {"id": 2, "name": "Mechanical Keyboard", "price": 2499, "image": "https://placehold.co/60x60?text=Keyboard"},
+    {"id": 3, "name": "Bluetooth Headphones", "price": 1999, "image": "https://placehold.co/60x60?text=Phones"},
+    {"id": 4, "name": "USB-C Cable", "price": 299, "image": "https://placehold.co/60x60?text=Cable"},
+    {"id": 5, "name": "Laptop Stand", "price": 1299, "image": "https://placehold.co/60x60?text=Stand"},
+    {"id": 6, "name": "Webcam HD", "price": 1799, "image": "https://placehold.co/60x60?text=Webcam"}
+  ]
+}

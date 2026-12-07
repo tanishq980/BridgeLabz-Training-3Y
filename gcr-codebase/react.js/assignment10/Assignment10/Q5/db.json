@@ -1,0 +1,14 @@
+{
+  "timetable": [
+    {"id": 1, "day": "Monday", "subject": "Data Structures", "faculty": "Dr. Sharma", "time": "09:00 - 10:00"},
+    {"id": 2, "day": "Monday", "subject": "DBMS", "faculty": "Prof. Gupta", "time": "10:00 - 11:00"},
+    {"id": 3, "day": "Monday", "subject": "Java Lab", "faculty": "Ms. Verma", "time": "11:30 - 01:30"},
+    {"id": 4, "day": "Tuesday", "subject": "Microprocessors", "faculty": "Dr. Singh", "time": "09:00 - 10:00"},
+    {"id": 5, "day": "Tuesday", "subject": "Data Structures", "faculty": "Dr. Sharma", "time": "10:00 - 11:00"},
+    {"id": 6, "day": "Wednesday", "subject": "Web Technology", "faculty": "Mr. Khan", "time": "09:00 - 10:00"},
+    {"id": 7, "day": "Wednesday", "subject": "DBMS Lab", "faculty": "Prof. Gupta", "time": "11:00 - 01:00"},
+    {"id": 8, "day": "Thursday", "subject": "Java", "faculty": "Ms. Verma", "time": "09:00 - 10:00"},
+    {"id": 9, "day": "Friday", "subject": "Microprocessors Lab", "faculty": "Dr. Singh", "time": "10:00 - 12:00"},
+    {"id": 10, "day": "Friday", "subject": "Seminar", "faculty": "Dr. Rao", "time": "02:00 - 03:00"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "users": [
+    {"id": 1, "name": "Asha"}, {"id": 2, "name": "Ravi"}, {"id": 3, "name": "Neha"},
+    {"id": 4, "name": "Karan"}, {"id": 5, "name": "Pooja"}, {"id": 6, "name": "Sameer"}
+  ],
+  "orders": [
+    {"id": 1, "userId": 1, "amount": 1200}, {"id": 2, "userId": 2, "amount": 800},
+    {"id": 3, "userId": 3, "amount": 450}, {"id": 4, "userId": 1, "amount": 2300},
+    {"id": 5, "userId": 4, "amount": 150}
+  ],
+  "products": [
+    {"id": 1, "name": "Mouse"}, {"id": 2, "name": "Keyboard"}, {"id": 3, "name": "Monitor"},
+    {"id": 4, "name": "Webcam"}, {"id": 5, "name": "Speaker"}
+  ]
+}

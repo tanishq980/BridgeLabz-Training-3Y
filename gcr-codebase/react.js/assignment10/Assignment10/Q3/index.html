@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q3 - Task Manager</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:600px;margin:30px auto;background:#fff;padding:20px;border-radius:10px}
+li{list-style:none;padding:8px;border-bottom:1px solid #eee}
+li.done span.title{text-decoration:line-through;color:#999}
+.pr{font-size:12px;color:#fff;background:#2c3e90;border-radius:8px;padding:1px 7px;margin-left:8px}
+</style></head>
+<body><main>
+<h1>Task Manager</h1>
+<label for="filter">Show: </label>
+<select id="filter">
+<option value="all">All Tasks</option>
+<option value="low">Low Priority</option>
+<option value="medium">Medium Priority</option>
+<option value="high">High Priority</option>
+<option value="completed">Completed</option>
+</select>
+<ul id="tasks"></ul>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body></html>

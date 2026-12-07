@@ -1,0 +1,9 @@
+{
+  "users": [
+    {"id": 1, "name": "Asha Verma", "email": "asha@gmail.com", "password": "asha12345"},
+    {"id": 2, "name": "Ravi Kumar", "email": "ravi@gmail.com", "password": "ravi12345"},
+    {"id": 3, "name": "Neha Singh", "email": "neha@gmail.com", "password": "neha12345"},
+    {"id": 4, "name": "Karan Mehta", "email": "karan@gmail.com", "password": "karan1234"},
+    {"id": 5, "name": "Pooja Sharma", "email": "pooja@gmail.com", "password": "pooja1234"}
+  ]
+}

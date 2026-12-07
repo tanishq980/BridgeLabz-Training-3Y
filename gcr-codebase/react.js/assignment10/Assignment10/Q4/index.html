@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q4 - Multi-API Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6fb}
+main{max-width:700px;margin:30px auto}
+.cards{display:flex;gap:15px}
+.card{flex:1;background:#fff;border-radius:10px;padding:20px;text-align:center;box-shadow:0 2px 6px #0002}
+.card h2{margin:0;font-size:36px;color:#2c3e90}
+.skeleton{background:linear-gradient(90deg,#eee 25%,#ddd 50%,#eee 75%);background-size:200% 100%;animation:s 1.2s infinite;border-radius:6px}
+.skeleton.big{height:40px;width:60%;margin:0 auto 10px}.skeleton.small{height:16px;width:40%;margin:0 auto}
+@keyframes s{from{background-position:200% 0}to{background-position:-200% 0}}
+#warning{display:none;background:#fff3cd;color:#856404;padding:10px;border-radius:6px;margin-bottom:12px}
+</style></head>
+<body><main>
+<h1>Dashboard</h1>
+<div id="warning">Some data could not be loaded.</div>
+<section class="cards" id="cards"></section>
+</main>
+<script src="script.js"></script>
+</body></html>
